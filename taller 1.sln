@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Elementos de la solución", "Elementos de la solución", "{D107F4C8-89CC-BEA8-D3D7-CA6B7733353D}"
+	ProjectSection(SolutionItems) = preProject
+		diplomado-gobernabilidad.html = diplomado-gobernabilidad.html
+		diplomado-liderazgo.html = diplomado-liderazgo.html
+		estilos.css = estilos.css
+		factura.html = factura.html
+		index.html = index.html
+		modulo1-gobernabilidad.pdf = modulo1-gobernabilidad.pdf
+		modulo1-liderazgo.pdf = modulo1-liderazgo.pdf
+		modulo2-gobernabilidad.pdf = modulo2-gobernabilidad.pdf
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3D2F5616-F23E-4C1A-A8C9-6D69A12FCB85}
+	EndGlobalSection
+EndGlobal
